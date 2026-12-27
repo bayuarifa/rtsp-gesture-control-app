@@ -1,0 +1,33 @@
+name: RTSP Gesture Control 1.0
+slug: rtsp_gesture_control_final
+version: '1.0.0'
+description: Local multi-camera gesture events with optional face verification
+arch: [amd64]
+startup: application
+boot: manual
+init: false
+homeassistant_api: true
+ingress: true
+ingress_port: 8099
+panel_admin: true
+options:
+  mode: monitor
+  cameras: []
+  fps_per_camera: 5
+  confidence: 0.5
+  confirm_frames: 1
+  cooldown_seconds: 2
+schema:
+  mode: list(monitor|event)
+  cameras:
+    - id: str
+      enabled: bool
+      room: str?
+      rtsp_url: str
+      username: str?
+      password: password?
+      require_face: bool?
+  fps_per_camera: int(1,10)
+  confidence: float(0.1,1)
+  confirm_frames: int(1,5)
+  cooldown_seconds: int(1,30)

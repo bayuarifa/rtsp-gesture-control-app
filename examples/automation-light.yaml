@@ -1,0 +1,32 @@
+alias: Gesture ruang tamu - lampu ON dan OFF
+triggers:
+  - trigger: event
+    event_type: rtsp_gesture_detected
+    event_data:
+      camera_id: ruang_tamu
+      gesture: Open_Palm
+    id: on_palm
+  - trigger: event
+    event_type: rtsp_gesture_detected
+    event_data:
+      camera_id: ruang_tamu
+      gesture: Thumb_Up
+    id: off_thumb
+conditions: []
+actions:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: on_palm
+        sequence:
+          - action: light.turn_on
+            target:
+              entity_id: light.lampu_ruang_tamu
+      - conditions:
+          - condition: trigger
+            id: off_thumb
+        sequence:
+          - action: light.turn_off
+            target:
+              entity_id: light.lampu_ruang_tamu
+mode: queued

@@ -1,0 +1,18 @@
+mode: monitor
+cameras:
+  - id: ruang_tamu
+    room: Ruang Tamu
+    enabled: true
+    rtsp_url: rtsp://192.0.2.10:554/stream
+    username: ganti_username
+    password: ganti_password
+    require_face: false
+  - id: kamar
+    room: Kamar
+    enabled: false
+    rtsp_url: rtsp://192.0.2.11:554/stream
+    require_face: false
+fps_per_camera: 5
+confidence: 0.5
+confirm_frames: 1
+cooldown_seconds: 2
