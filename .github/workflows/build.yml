@@ -1,0 +1,16 @@
+name: Build app
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build RTSP Gesture Control
+        run: docker build --platform linux/amd64 -t rtsp-gesture-control:ci ./rtsp_gesture_control_final
