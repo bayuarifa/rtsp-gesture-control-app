@@ -1,0 +1,9 @@
+# Data aplikasi tidak boleh ikut terunggah ke repository publik
+data/
+*.db
+session.key
+photos/
+# Berkas bawaan Python
+__pycache__/
+*.pyc
+.env
