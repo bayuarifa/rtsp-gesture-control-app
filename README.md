@@ -3,6 +3,8 @@
 > ⚠️ **TAHAP UJI COBA (BETA)**
 > Proyek ini masih diuji dan bisa berubah tanpa pemberitahuan. Sudah diuji pada Home Assistant OS Intel/AMD 64-bit dengan satu kamera RTSP. Belum diuji luas pada banyak kamera, perangkat lain, atau Raspberry Pi.
 > Pengenalan wajah bukan sistem keamanan dan tidak mengecek foto palsu. **Jangan dipakai untuk kunci, alarm, atau kontrol akses.** Pakai untuk lampu atau kipas saja.
+>
+<a href="https://saweria.co/bayuaziz"><img src="saweria-rp.svg" alt="Traktir lewat Saweria"></a>
 
 Aplikasi (app) Home Assistant yang membaca video CCTV lewat RTSP, mengenali gerakan tangan di komputer Anda sendiri, lalu mengirim pesan ke Home Assistant. Anda memakai pesan itu untuk menyalakan atau mematikan perangkat lewat Automation. Tidak ada layanan awan dan tidak ada biaya langganan.
 
@@ -260,4 +262,6 @@ Jika bertanya di GitHub, sertakan baris Log yang bermasalah. **Hapus password, t
 
 ## Dukung proyek ini
 
-Jika proyek ini membantu, Anda bisa mendukungnya di [Saweria](https://saweria.co/bayuaziz).
+Jika proyek ini membantu, Anda bisa mendukungnya di
+
+<a href="https://saweria.co/bayuaziz"><img src="saweria-rp.svg" alt="Traktir lewat Saweria"></a>
