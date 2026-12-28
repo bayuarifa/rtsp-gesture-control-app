@@ -194,4 +194,6 @@ Jika bertanya di GitHub, sertakan baris Log yang bermasalah. **Hapus password, t
 
 ## 13. Dukung proyek ini
 
-Jika proyek ini membantu, Anda bisa mendukungnya di [Saweria](https://saweria.co/bayuaziz).
+Jika proyek ini membantu, Anda bisa mendukungnya di
+
+<a href="https://saweria.co/bayuaziz"><img src="saweria-rp.svg" alt="Traktir lewat Saweria"></a>
